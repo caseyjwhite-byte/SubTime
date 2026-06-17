@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soccer ball, centered within the adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 a24,24 0 1,0 0.1,0 z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,42 l7,5 -3,8 -8,0 -3,-8 z" />
+    <path
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="2"
+        android:pathData="M54,47 L54,38 M61,47 L69,44 M58,55 L64,62 M50,55 L44,62 M47,47 L39,44" />
+</vector>
